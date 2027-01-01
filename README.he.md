@@ -7,7 +7,7 @@ SideCam מציגה שידור חי ממצלמת Xiaomi Home בחלון קטן ב
 ## התקנה
 
 1. צריך ממיר או טלוויזיית Android TV 12 ומעלה עם מעבד ARM, מצלמת Xiaomi Home תואמת וחשבון שמורשה לצפות בה. ודאו שהמצלמה עובדת ב־Xiaomi Home וששני המכשירים נמצאים ברשת הביתית.
-2. הורידו את קובץ ה־APK החתום מדף **Releases** של הפרויקט, או השתמשו בקובץ `SideCam-0.1.8.apk` שקיבלתם עם חבילת ההפצה.
+2. הורידו את קובץ ה־APK החתום מ[גרסה v0.1.8 ב־GitHub](https://github.com/shonsalomonovitch/SideCam/releases/tag/v0.1.8), או השתמשו בקובץ `SideCam-0.1.8.apk` שקיבלתם עם חבילת ההפצה.
 3. התקינו [Android Platform-Tools](https://developer.android.com/tools/releases/platform-tools) במחשב. הפעילו אפשרויות מפתח ו־ADB בטלוויזיה. בחיבור אלחוטי, הזינו קוד צימוד אם הטלוויזיה מבקשת, ואשרו את החיבור באמצעות השלט.
 
    ```sh

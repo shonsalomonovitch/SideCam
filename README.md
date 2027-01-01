@@ -27,7 +27,7 @@ SideCam is an independent project and a supplementary camera viewer. Noise and p
 
 ## Install the APK
 
-1. Get the signed APK from this repository’s **Releases** page. If you received a release package directly, use the signed `SideCam-0.1.8.apk` inside it. For a source checkout, see [Build from source](#build-from-source).
+1. Get the signed APK from the [v0.1.8 release](https://github.com/shonsalomonovitch/SideCam/releases/tag/v0.1.8). If you received a release package directly, use the signed `SideCam-0.1.8.apk` inside it. For a source checkout, see [Build from source](#build-from-source).
 2. Install [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) on your computer. Turn on developer options and ADB debugging on your Android TV. The exact steps depend on the manufacturer.
 3. Connect over USB or use your TV’s network debugging option. If your TV displays a wireless pairing code, run `adb pair TV_IP:PAIRING_PORT` first. Connect using the debugging port shown by the TV, then confirm the debugging prompt on the TV.
 
