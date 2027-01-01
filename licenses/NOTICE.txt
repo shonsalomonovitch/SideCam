@@ -1,0 +1,13 @@
+SideCam includes portions of Mxiang Camera Viewer (Agustín Cantero, MIT),
+the xiaomi-camera-viewer bridge (Luboš Hnaníček and contributors, MIT), and
+code derived from go2rtc (Alexey Khit, MIT). See MXIANG-MIT.txt,
+XIAOMI-CAMERA-VIEWER-MIT.txt and GO2RTC-MIT.txt. The bridge source ships its original notices under bridge/.
+
+Generated native bindings use the Go runtime and the Go x/mobile, x/crypto and
+x/sys modules. Their licenses are supplied in this directory. AndroidX, Kotlin,
+Kotlin Coroutines and Android application libraries are covered by their
+upstream notices and the Apache License 2.0.
+
+Sound classification uses the bundled, unmodified Google YAMNet model and
+the LiteRT interpreter. See YAMNET-NOTICE.txt for model, runtime and ontology
+attribution.

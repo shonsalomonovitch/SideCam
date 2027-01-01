@@ -1,0 +1,13 @@
+YAMNet audio event classifier, Google LLC and the TensorFlow Authors.
+Model file: yamnet.tflite (MediaPipe release 1, float32).
+License: Apache License 2.0, see APACHE-2.0.txt.
+Source: https://storage.googleapis.com/mediapipe-models/audio_classifier/yamnet/float32/1/yamnet.tflite
+SHA-256: 4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf
+
+The model's embedded class names come from the Google AudioSet ontology,
+licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+https://research.google.com/audioset/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Google AI Edge LiteRT 1.4.2, Apache License 2.0.
+https://github.com/google-ai-edge/LiteRT

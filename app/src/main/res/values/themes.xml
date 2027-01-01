@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Tomi" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#080A0F</item>
+        <item name="android:windowSplashScreenBackground">#080A0F</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/tomi_mark</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">#72D8DF</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
