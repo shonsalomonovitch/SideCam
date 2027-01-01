@@ -4,6 +4,12 @@ Watch a compatible Xiaomi Home camera on Android TV while you watch something el
 
 [מדריך התקנה בעברית](README.he.md) · [Privacy and security](docs/SECURITY.md) · [Hardware and test results](docs/TEST_REPORT.md)
 
+## Product preview
+
+This AI-generated concept illustration shows how SideCam can keep a nursery camera visible in the upper-right corner while you enjoy a TV show. It is a product mockup, not an emulator capture.
+
+![SideCam concept showing a sleeping baby in a small top-right camera window over an original legal-drama scene](docs/screenshots/sidecam-streaming-demo.jpg)
+
 ## Screenshots
 
 These emulator captures show the real SideCam floating-window UI with an illustrated nursery. The featured shot uses a photo of a real World Cup match.
